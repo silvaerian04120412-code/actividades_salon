@@ -1,5 +1,5 @@
 <?php
-
+//probando enlace
 $host = "localhost";
 $user = "root";
 $pass = "";
